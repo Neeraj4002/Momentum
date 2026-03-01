@@ -1,0 +1,10 @@
+{
+    "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "args": ["-NoExit", "-Command", "$env:Path += ';D:\\SNK\\flutter\\bin'"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "cmake.ignoreCMakeListsMissing": true
+}
